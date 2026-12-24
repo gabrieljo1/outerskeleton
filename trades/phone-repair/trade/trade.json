@@ -1,0 +1,113 @@
+{
+  "trade": "Phone, tablet and laptop repair",
+  "schemaType": "MobilePhoneStore",
+  "mapLinks": ["google"],
+  "blocks": {
+    "header": true,
+    "list": true,
+    "detail": true,
+    "enquiry": true,
+    "hours": true,
+    "directions": true,
+    "call": true
+  },
+  "order": [
+    "list",
+    "price-note",
+    "enquiry",
+    "refurbished",
+    "we-buy",
+    "visit",
+    "hours",
+    "directions"
+  ],
+  "allowedLinkHosts": [],
+  "extraBlocks": [
+    { "id": "price-note", "tab": "" },
+    { "id": "refurbished", "tab": "For sale", "icon": "list" },
+    { "id": "we-buy", "tab": "We buy", "icon": "enquiry" },
+    { "id": "visit", "tab": "Visit", "icon": "directions" }
+  ],
+  "words": {
+    "pageTitle": "{name}: phone repairs in {town}",
+    "tabList": "Repairs",
+    "tabEnquiry": "Get a quote",
+    "tabHours": "",
+    "tabDirections": "",
+    "directionsHeading": "Find us",
+    "listHeading": "Repairs",
+    "listIntro": "Pick your device to see what we fix. Where there is no price, ask in store or get a quote on WhatsApp.",
+    "filterLabel": "Device",
+    "filterAll": "All devices",
+    "priceAsk": "Ask in store",
+    "emptyFilter": "Nothing listed for this device yet. Ask in store.",
+    "askAbout": "Ask for a price on WhatsApp",
+    "askAboutMessage": "Hello, I would like a price for: {item}.",
+    "enquiryHeading": "Get a quote",
+    "enquiryIntro": "Three quick questions and the WhatsApp message gets written for you. Nothing is sent until you press send in WhatsApp.",
+    "enquiryNoJs": "Tell us the device, the model and what is wrong, then press the button. WhatsApp opens with your message ready to send.",
+    "enquiryGreeting": "Hello, I would like a repair quote",
+    "hoursHeading": "Opening hours",
+    "callButton": "Call",
+    "whatsappButton": "WhatsApp",
+    "posterCta": "Scan for repairs, quotes and directions",
+    "visitHeading": "Visit us",
+    "howHeading": "How a repair works",
+    "repairSteps": [
+      "Tell us the device and what is wrong, on WhatsApp or in the shop.",
+      "We check it and tell you the price before we start.",
+      "We repair it, and you pay when you collect it."
+    ],
+    "warrantyHeading": "Warranty",
+    "warrantyAsk": "Ask in store about the warranty on your repair.",
+    "rightsLine": "This is on top of your legal rights, which it does not affect.",
+    "shopPhotoHeading": "Inside the shop",
+    "googleMaps": "Directions in Google Maps",
+    "refurbishedHeading": "Refurbished phones",
+    "refurbishedAsk": "Ask about a phone on WhatsApp",
+    "refurbishedAskMessage": "Hello, I would like to ask about a refurbished phone.",
+    "condition": "Condition",
+    "storage": "Storage",
+    "weBuyHeading": "We buy phones",
+    "weBuyAsk": "Ask what we would pay",
+    "weBuyAskMessage": "Hello, I would like to sell my phone. It is a "
+  },
+  "enquiry": {
+    "steps": [
+      {
+        "id": "device",
+        "type": "choice",
+        "legend": "What needs fixing?",
+        "options": "categories",
+        "required": true,
+        "line": "Device: {value}"
+      },
+      {
+        "id": "model",
+        "type": "text",
+        "legend": "Which model is it?",
+        "hint": "For example iPhone 13, Galaxy A54 or HP Pavilion 15. Not sure? Write the brand.",
+        "required": true,
+        "line": "Model: {value}"
+      },
+      {
+        "id": "fault",
+        "type": "choice",
+        "legend": "What is wrong with it?",
+        "options": [
+          "Cracked or broken screen",
+          "Battery runs down fast",
+          "Will not charge",
+          "Water or liquid damage",
+          "Camera",
+          "Buttons or keyboard",
+          "Will not turn on",
+          "Software or data",
+          "Something else"
+        ],
+        "required": true,
+        "line": "Problem: {value}"
+      }
+    ]
+  }
+}

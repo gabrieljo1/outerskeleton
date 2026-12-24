@@ -1,0 +1,59 @@
+/* Print pages: A4 poster and A6 review card. Black QR on white, at least
+   4 modules of white round it (qrcode.com). Sizes in mm so they print true.
+   On screen the page shows at paper size so you can check it before printing. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: #ffffff; color: #111111; }
+body { font-family: var(--font-body); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+h1, p { margin: 0; }
+.preview-strip { background: #111111; color: #ffffff; padding: 3mm 6mm; font-size: 10pt; text-align: center; border-bottom: 1mm dashed #ffffff; }
+.preview-strip p { margin: 0; }
+.qr { width: 100%; height: auto; }
+.qr-missing { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border: 0.8mm dashed #111111; padding: 6mm; text-align: center; font-weight: 700; }
+
+/* A4 poster */
+.sheet-a4 {
+  width: 210mm; min-height: 297mm; margin: 0 auto; padding: 16mm 16mm 14mm;
+  display: flex; flex-direction: column; gap: 8mm;
+  background: var(--bg); color: var(--text);
+  border-top: 14mm solid var(--brand);
+}
+.p-name {
+  font-family: var(--font-display); font-weight: var(--display-weight); font-stretch: var(--display-stretch);
+  text-transform: var(--display-case); letter-spacing: var(--display-tracking);
+  font-size: 40pt; line-height: 1; overflow-wrap: anywhere; hyphens: auto;
+}
+.p-name.is-long { font-size: 30pt; }
+.p-name.is-very-long { font-size: 22pt; }
+.p-tagline { font-size: 16pt; max-width: 150mm; }
+.p-qr { width: 110mm; background: #ffffff; color: #111111; padding: 0 0 5mm; border: 0.8mm solid #111111; }
+.p-cta { font-size: 13pt; font-weight: 700; padding: 0 5mm; }
+.p-url { font-size: 11pt; padding: 1mm 5mm 0; overflow-wrap: anywhere; }
+.p-facts { display: flex; gap: 10mm; margin-top: auto; align-items: flex-start; }
+.p-hours { border-collapse: collapse; font-size: 11pt; flex: 1; font-variant-numeric: tabular-nums; }
+.p-hours caption { text-align: left; font-weight: 800; font-size: 13pt; padding-bottom: 2mm; }
+.p-hours th, .p-hours td { text-align: left; padding: 1.2mm 4mm 1.2mm 0; border-bottom: 0.3mm solid var(--rule); }
+.p-contact { flex: 1; font-size: 12pt; line-height: 1.4; }
+.p-phone { font-size: 20pt; font-weight: 800; margin-bottom: 3mm; font-variant-numeric: tabular-nums; }
+
+/* A6 review card */
+.sheet-a6 {
+  width: 105mm; min-height: 148mm; margin: 0 auto; padding: 9mm 9mm 8mm;
+  display: flex; flex-direction: column; gap: 3.5mm;
+  background: var(--bg); color: var(--text); border-left: 5mm solid var(--brand);
+}
+.c-name { font-weight: 800; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.06em; }
+.c-head { font-family: var(--font-display); font-weight: var(--display-weight); font-stretch: var(--display-stretch); text-transform: var(--display-case); font-size: 20pt; line-height: 1.05; }
+.c-text { font-size: 10.5pt; line-height: 1.4; }
+.c-qr { width: 52mm; margin-top: auto; background: #ffffff; color: #111111; border: 0.6mm solid #111111; padding-bottom: 3mm; }
+.c-cta { font-size: 9.5pt; font-weight: 700; padding: 0 3mm; }
+
+@media screen {
+  body { background: #d9d9d4; padding: 8mm 0; }
+  .sheet-a4, .sheet-a6 { box-shadow: 0 1mm 4mm rgba(0, 0, 0, 0.25); }
+}
+@media print {
+  .sheet-a4, .sheet-a6 { margin: 0; }
+  .sheet-a4 { height: 297mm; }
+  .sheet-a6 { height: 148mm; }
+  .preview-strip { position: absolute; left: 0; right: 0; top: 0; z-index: 2; }
+}

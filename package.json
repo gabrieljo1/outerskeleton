@@ -1,0 +1,20 @@
+{
+  "name": "outerskeleton",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Generates small, secure websites for small shops from one JSON file per shop",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node trades/phone-repair/build.js demo-shop --preview",
+    "lint": "node tests/lint.js",
+    "test": "node tests/run.js",
+    "test:unit": "node tests/unit.js && node trades/phone-repair/tests/unit.js && node tests/research-unit.js"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "playwright": "^1.65.2"
+  }
+}

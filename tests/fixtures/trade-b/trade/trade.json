@@ -1,0 +1,55 @@
+{
+  "trade": "Test trade B (invented, for testing core only)",
+  "schemaType": "Store",
+  "mapLinks": [
+    "google"
+  ],
+  "blocks": {
+    "header": true,
+    "list": true,
+    "detail": true,
+    "enquiry": true,
+    "hours": true,
+    "directions": true,
+    "call": false
+  },
+  "order": [
+    "list",
+    "notice",
+    "hours",
+    "enquiry",
+    "directions"
+  ],
+  "extraBlocks": [
+    {
+      "id": "notice",
+      "tab": "Notice",
+      "icon": "extra"
+    }
+  ],
+  "words": {
+    "tabList": "Stock",
+    "listHeading": "In stock",
+    "enquiryHeading": "Ask about stock",
+    "enquiryGreeting": "Hi"
+  },
+  "enquiry": {
+    "steps": [
+      {
+        "id": "item",
+        "type": "choice",
+        "legend": "Which item?",
+        "options": "items",
+        "required": true,
+        "line": "Item: {value}"
+      },
+      {
+        "id": "question",
+        "type": "textarea",
+        "legend": "Your question",
+        "required": true,
+        "line": "{value}"
+      }
+    ]
+  }
+}

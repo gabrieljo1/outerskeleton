@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "name": "Sample Phone Repairs",
+  "tagline": "Invented details. Not a real business.",
+  "description": "Sample Phone Repairs is invented data for previewing this skeleton. Replace every value before a live build.",
+  "url": "https://sample-phone-repairs.example/",
+  "phone": "0161 496 0000",
+  "whatsapp": "07700 900000",
+  "email": "hello@sample-phone-repairs.example",
+  "address": {
+    "line1": "1 Sample Street",
+    "town": "Sampletown",
+    "postcode": "ZZ99 9ZZ",
+    "directionsNote": "Sample note: next to the invented bus stop."
+  },
+  "legal": {
+    "name": "Sample Phone Repairs"
+  },
+  "hours": {
+    "mon": [["09:00", "18:00"]],
+    "tue": [["09:00", "18:00"]],
+    "wed": [["09:00", "18:00"]],
+    "thu": [["09:00", "18:00"]],
+    "fri": [["09:00", "18:00"]],
+    "sat": [["10:00", "17:00"]],
+    "sun": []
+  },
+  "hoursExceptions": [],
+  "reviewUrl": "https://g.page/r/sample-review-link/review",
+  "categories": [
+    { "id": "phone", "label": "Phone" },
+    { "id": "tablet", "label": "Tablet" },
+    { "id": "laptop", "label": "Laptop" }
+  ],
+  "items": [
+    { "id": "phone-screen", "name": "Phone screen repair", "category": "phone", "price": 49, "priceFrom": true, "summary": "Sample price, invented.", "description": "Sample description of a screen repair.", "details": [["Usually takes", "Sample: 1 hour"]], "sample": true },
+    { "id": "phone-battery", "name": "Phone battery replacement", "category": "phone", "price": 35, "summary": "Sample price, invented.", "sample": true },
+    { "id": "phone-charging", "name": "Phone charging port repair", "category": "phone", "summary": "No price: shows Ask in store.", "sample": true },
+    { "id": "tablet-screen", "name": "Tablet screen repair", "category": "tablet", "summary": "No price: shows Ask in store.", "sample": true },
+    { "id": "laptop-keyboard", "name": "Laptop keyboard repair", "category": "laptop", "price": 60, "priceFrom": true, "summary": "Sample price, invented.", "sample": true }
+  ],
+  "extra": {
+    "priceNote": "Sample note: prices include VAT and parts.",
+    "warranty": "Sample warranty: 90 days on the part we fitted."
+  }
+}

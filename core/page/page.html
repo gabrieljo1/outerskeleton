@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js" data-header="{{LAYOUT_HEADER}}" data-list="{{LAYOUT_LIST}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{{ROBOTS}}<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="theme-color" content="{{THEME_COLOR}}">
+{{CANONICAL}}<script>document.documentElement.className = 'js';</script>
+<style>
+{{CSS}}
+</style>
+<script type="application/ld+json">{{SCHEMA}}</script>
+</head>
+<body>
+{{PREVIEW_STRIP}}<a class="skip" href="#main">{{SKIP}}</a>
+{{HEADER}}
+{{TABS}}
+<main id="main" tabindex="-1">
+{{BLOCKS}}
+</main>
+{{FOOTER}}
+{{SHEET}}
+{{DATA}}
+<script>
+{{JS}}
+</script>
+</body>
+</html>

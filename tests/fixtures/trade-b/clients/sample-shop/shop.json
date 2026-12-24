@@ -1,0 +1,172 @@
+{
+  "sample": true,
+  "name": "Sample Shop B",
+  "tagline": "Invented stock for testing.",
+  "description": "Sample Shop B is invented test data for checking OuterSkeleton with a different look. It is not a real business.",
+  "url": "https://sample-shop-b.example/",
+  "phone": "0161 496 0123",
+  "whatsapp": "07700 900123",
+  "email": "hello@sample-shop-b.example",
+  "address": {
+    "line1": "1 Sample Street",
+    "town": "Testford",
+    "postcode": "ZZ99 9ZZ"
+  },
+  "legal": {
+    "name": "Sample Shop B Ltd",
+    "companyNumber": "00000000",
+    "registeredIn": "England and Wales",
+    "registeredOffice": "1 Sample Street, Testford ZZ99 9ZZ"
+  },
+  "hours": {
+    "mon": [],
+    "tue": [
+      [
+        "09:00",
+        "17:30"
+      ]
+    ],
+    "wed": [
+      [
+        "09:00",
+        "17:30"
+      ]
+    ],
+    "thu": [
+      [
+        "09:00",
+        "17:30"
+      ]
+    ],
+    "fri": [
+      [
+        "09:00",
+        "13:00"
+      ],
+      [
+        "17:00",
+        "02:00"
+      ]
+    ],
+    "sat": [
+      [
+        "10:00",
+        "02:00"
+      ]
+    ],
+    "sun": [
+      [
+        "12:00",
+        "16:00"
+      ]
+    ]
+  },
+  "hoursExceptions": [
+    {
+      "date": "2026-12-25",
+      "closed": true,
+      "note": "Christmas Day"
+    },
+    {
+      "date": "2026-12-31",
+      "open": [
+        [
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "note": "New Year's Eve"
+    }
+  ],
+  "reviewUrl": "https://g.page/r/sample-review-link/review",
+  "categories": [
+    {
+      "id": "small",
+      "label": "Small jobs"
+    },
+    {
+      "id": "large",
+      "label": "Large jobs"
+    }
+  ],
+  "items": [
+    {
+      "id": "quick-check",
+      "name": "Quick check",
+      "category": "small",
+      "price": 10,
+      "summary": "Ten-minute look and advice.",
+      "description": "A sample item with a fixed price.",
+      "details": [
+        [
+          "Time",
+          "About 10 minutes"
+        ],
+        [
+          "Booking",
+          "Not needed"
+        ]
+      ],
+      "sample": true,
+      "photo": "sample-one.jpg",
+      "alt": "Sample photo: blue and yellow blocks on a grey table"
+    },
+    {
+      "id": "standard-job",
+      "name": "Standard job",
+      "category": "small",
+      "price": 24.5,
+      "priceFrom": true,
+      "summary": "Most everyday jobs.",
+      "details": [
+        [
+          "Time",
+          "Same day"
+        ]
+      ],
+      "sample": true,
+      "photo": "sample-two.png",
+      "alt": "Sample photo: green circles on a cream background"
+    },
+    {
+      "id": "big-job",
+      "name": "Big job",
+      "category": "large",
+      "price": 120,
+      "priceFrom": true,
+      "summary": "Quoted after a look.",
+      "sample": true,
+      "photo": "sample-three.webp",
+      "alt": "Sample photo: red stripes across an orange square",
+      "details": [
+        [
+          "Condition",
+          "Sample"
+        ]
+      ]
+    },
+    {
+      "id": "custom",
+      "name": "Something else",
+      "category": "large",
+      "summary": "Tell us what you need.",
+      "sample": true,
+      "details": [
+        [
+          "Condition",
+          "Sample"
+        ]
+      ]
+    }
+  ],
+  "extra": {
+    "notice": "Sample notice: this block comes from the trade, not from core."
+  },
+  "photos": [
+    {
+      "id": "notice",
+      "file": "sample-one.jpg",
+      "alt": "Invented picture: coloured blocks on a grey table."
+    }
+  ]
+}

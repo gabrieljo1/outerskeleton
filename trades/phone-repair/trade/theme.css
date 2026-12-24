@@ -1,0 +1,43 @@
+/* Phone repair: a cool workbench grey, ink-black type and one signal yellow
+   for the things to press. Slightly condensed headings,
+   soft 12px corners, hairline rules, stacked header. */
+.masthead .tagline { font-weight: 600; }
+.btn-accent { box-shadow: inset 0 -3px 0 rgba(16, 20, 24, 0.25); }
+h2 { letter-spacing: var(--display-tracking); }
+.group-name { color: var(--text); border-bottom-width: 2px; }
+.item-price { color: var(--text); }
+.item-price:not(:has(*)) { font-weight: 600; }
+
+/* Price note sits right under the list, as part of it. */
+.block-price-note { border-top: 0; padding: 0 0 32px; margin-top: -24px; }
+.price-note { color: var(--muted); }
+
+/* Visit */
+.visit-grid { display: grid; gap: 28px; }
+.visit-text h3 { font-size: 1.25rem; margin: 22px 0 10px; }
+.visit-text h3:first-child { margin-top: 0; }
+.repair-steps { counter-reset: step; display: grid; gap: 10px; max-width: 60ch; }
+.repair-steps li { counter-increment: step; display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; }
+.repair-steps li::before {
+  content: counter(step); display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent);
+  font-weight: 800; font-variant-numeric: tabular-nums;
+}
+.rights { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
+.visit-grid .shop-photo { margin: 0; max-width: none; }
+.visit-grid .shop-photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-caption { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+
+/* Hours and Find us continue the Visit screen: no rule between them. */
+.block-hours, .block-directions { border-top: 0; padding-top: 8px; }
+.block-hours h2, .block-directions h2 { font-size: clamp(1.35rem, 4.6vw, 1.8rem); }
+
+/* Refurbished phones */
+.phones { display: grid; gap: 12px; }
+.phone { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; padding: 16px; background: var(--surface); border: var(--rule-w) solid var(--rule); border-radius: var(--radius); }
+.phone-name { font-size: 1.15rem; }
+.phone-warranty { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+
+@media (min-width: 900px) {
+  .visit-grid { grid-template-columns: 1.1fr 1fr; align-items: start; }
+}

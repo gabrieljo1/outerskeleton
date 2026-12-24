@@ -1,0 +1,39 @@
+{
+  "about": "Features compared in the gap analysis. value = how much a customer on a phone gains (1 to 3); effort = how much work it is for us (1 to 3). list: A = a skeleton change, B = ask the shop owner (it claims something about the shop), C = an owner job off the website. skip = why we never do it; needs = a rival strength we must stop and ask about. themes = review-tally themes that show customers care. A trade's research/weights.json can change any field by id or add features. Change these and run gaps.js again; nothing is judged again.",
+  "thresholds": {},
+  "features": [
+    { "id": "https", "label": "Secure address (HTTPS)", "from": "measure", "value": 3, "effort": 1, "list": "A" },
+    { "id": "tapToCall", "label": "Tap-to-call link", "from": "measure", "value": 3, "effort": 1, "list": "A", "themes": ["phone", "getting through"] },
+    { "id": "whatsapp", "label": "WhatsApp link", "from": "measure", "value": 2, "effort": 1, "list": "A", "themes": ["whatsapp", "messages"] },
+    { "id": "openingHours", "label": "Opening hours on the site", "from": "measure", "value": 3, "effort": 1, "list": "A", "themes": ["hours", "opening hours"] },
+    { "id": "pricesShown", "label": "Prices shown", "from": "measure", "value": 3, "effort": 2, "list": "B", "ask": "Which prices are you happy to show, and are they the same for everyone?", "themes": ["price", "prices", "value"] },
+    { "id": "address", "label": "Full address with postcode", "from": "measure", "value": 3, "effort": 1, "list": "A" },
+    { "id": "directionsLink", "label": "Directions link to a map", "from": "measure", "value": 2, "effort": 1, "list": "A", "themes": ["location", "finding the shop"] },
+    { "id": "localBusinessData", "label": "LocalBusiness structured data", "from": "measure", "value": 2, "effort": 1, "list": "A" },
+    { "id": "titleAndDescription", "label": "Page title and search description", "from": "measure", "value": 2, "effort": 1, "list": "A" },
+    { "id": "altText", "label": "Photos described with alt text", "from": "measure", "value": 1, "effort": 1, "list": "A" },
+    { "id": "noSidewaysScroll", "label": "No sideways scrolling on a phone", "from": "measure", "value": 2, "effort": 1, "list": "A" },
+    { "id": "bigTargets", "label": "Buttons and links big enough to tap (24px)", "from": "measure", "value": 2, "effort": 1, "list": "A" },
+    { "id": "worksWithoutJs", "label": "Main content shows without JavaScript", "from": "measure", "value": 1, "effort": 2, "list": "A" },
+    { "id": "noThirdParty", "label": "No requests to other companies (trackers, widgets)", "from": "measure", "value": 1, "effort": 1, "list": "A" },
+    { "id": "lightPage", "label": "Light home page (under 1,500 KB)", "from": "metric", "metric": "homeKB", "limit": 1500, "better": "lower", "factor": 0.5, "value": 2, "effort": 2, "list": "A" },
+    { "id": "clearFirstScreen", "label": "First lines say what, where and how to get in touch", "from": "question", "question": "clear-first-screen", "hasAt": 2, "value": 3, "effort": 1, "list": "A" },
+    { "id": "clearMainAction", "label": "One clear main action (call, message or visit)", "from": "question", "question": "main-action", "is": ["call", "message", "visit"], "value": 2, "effort": 1, "list": "A" },
+    { "id": "nextStep", "label": "Says what to do next", "from": "question", "question": "next-step", "value": 3, "effort": 1, "list": "A" },
+    { "id": "afterContact", "label": "Explains what happens after you get in touch", "from": "question", "question": "after-contact", "value": 2, "effort": 1, "list": "A", "themes": ["explained", "communication"] },
+    { "id": "priceSpecific", "label": "A price for a specific job or product", "from": "question", "question": "price-specific", "value": 3, "effort": 2, "list": "B", "ask": "Which jobs can we show a fixed price for?", "themes": ["price", "prices", "value"] },
+    { "id": "findingTheShop", "label": "Help finding the shop (landmarks, parking, buses)", "from": "question", "question": "finding-the-shop", "value": 2, "effort": 1, "list": "B", "ask": "What helps people find you: a landmark, parking, a bus stop, which door?", "themes": ["location", "finding the shop", "parking"] },
+    { "id": "paymentMethods", "label": "Says how you can pay", "from": "question", "question": "payment-methods", "value": 1, "effort": 1, "list": "B", "ask": "Which ways of paying do you take: cash, card, contactless?", "themes": ["payment"] },
+    { "id": "hoursExceptions", "label": "Holiday and special hours", "from": "question", "question": "hours-exceptions", "value": 1, "effort": 1, "list": "B", "ask": "What are your hours over bank holidays?", "themes": ["hours", "closed when open"] },
+    { "id": "reviewsShown", "label": "Reviews or ratings shown on the site", "from": "question", "question": "reviews-shown", "skip": "Showing reviews means copying customer text or adding a review widget from another company. Structured data never includes ratings, and the review card sends customers to Google instead" },
+    { "id": "onlineBooking", "label": "Online booking, accounts or payment", "from": "question", "question": "online-booking-payment", "skip": "Core does not handle bookings that store data, accounts or payments", "needs": "payments, logins or stored customer data" },
+    { "id": "superlatives", "label": "Claims to be best, cheapest or fastest", "from": "question", "question": "superlative-claims", "skip": "Our sites never claim to be best, cheapest or fastest: objective claims need evidence (CAP Code rule 3.7) and an unqualified superlative is a comparison with every rival" }
+  ],
+  "ownerJobs": [
+    "Claim and verify the Google Business Profile, and keep its name, address, phone, category and hours exactly as the shop really is (Google: support.google.com/business/answer/3038177).",
+    "Keep opening hours, including bank holidays, the same on Google and on the site.",
+    "Add real photos of the shop front, the inside and the work to the profile, and add new ones now and then.",
+    "Reply to reviews, good or bad, politely and without naming the customer or their details.",
+    "Use the review card: ask every customer, with no reward (CMA guidance on fake reviews)."
+  ]
+}

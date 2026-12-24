@@ -1,0 +1,41 @@
+{
+  "colors": {
+    "bg": "#EEF0F2",
+    "surface": "#FFFFFF",
+    "text": "#101418",
+    "muted": "#4A5361",
+    "brand": "#101418",
+    "onBrand": "#F7F9FA",
+    "accent": "#FFD000",
+    "onAccent": "#101418",
+    "link": "#101418",
+    "focus": "#101418",
+    "rule": "#6B7480"
+  },
+  "fonts": [
+    {
+      "family": "Archivo",
+      "file": "core:archivo-latin-var.woff2",
+      "weight": "100 900",
+      "stretch": "62% 125%",
+      "licence": "OFL.txt"
+    }
+  ],
+  "type": {
+    "display": "\"Archivo\", \"Arial Narrow\", Arial, sans-serif",
+    "body": "\"Archivo\", Arial, sans-serif",
+    "displayWeight": "700",
+    "displayStretch": "88%",
+    "displayCase": "none",
+    "displayTracking": "-0.015em",
+    "bodySize": "16px"
+  },
+  "shape": {
+    "radius": "12px",
+    "ruleWidth": "1px"
+  },
+  "layout": {
+    "header": "stack",
+    "list": "rows"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "trade": "Test trade A (invented, for testing core only)",
+  "schemaType": "LocalBusiness",
+  "blocks": {
+    "header": true,
+    "list": true,
+    "detail": true,
+    "enquiry": true,
+    "hours": true,
+    "directions": true,
+    "call": true
+  },
+  "order": [
+    "list",
+    "enquiry",
+    "hours",
+    "directions"
+  ],
+  "words": {
+    "tabList": "Prices",
+    "listHeading": "Prices",
+    "enquiryHeading": "Ask for a quote"
+  },
+  "enquiry": {
+    "steps": [
+      {
+        "id": "topic",
+        "type": "choice",
+        "legend": "What do you need?",
+        "options": "items",
+        "required": true,
+        "line": "I am asking about: {value}"
+      },
+      {
+        "id": "detail",
+        "type": "textarea",
+        "legend": "Tell us a bit more",
+        "required": false,
+        "line": "{value}"
+      },
+      {
+        "id": "when",
+        "type": "text",
+        "legend": "When would suit you?",
+        "required": false,
+        "line": "When: {value}",
+        "placeholder": "For example, Saturday morning"
+      },
+      {
+        "id": "name",
+        "type": "text",
+        "legend": "Your first name",
+        "required": false,
+        "autocomplete": "given-name",
+        "line": "My name is {value}."
+      }
+    ]
+  }
+}

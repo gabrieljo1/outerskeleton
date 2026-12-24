@@ -1,0 +1,18 @@
+{
+  "about": "Phone repair features, added to OuterSkeleton's general ones (research/weights.json there). Same fields. Change value or effort and run gaps.js again.",
+  "features": [
+    { "id": "repairPriceDepth", "label": "Repair prices listed by model", "from": "question", "question": "repair-price-depth", "hasAt": 2, "value": 3, "effort": 2, "list": "B", "ask": "Which repairs on which models can we list with a price?", "themes": ["price", "prices", "value", "quote"] },
+    { "id": "devicesListed", "label": "Which devices and models are repaired", "from": "question", "question": "devices-listed", "hasAt": 2, "value": 2, "effort": 1, "list": "A", "themes": ["range", "devices"] },
+    { "id": "repairTime", "label": "How long a repair takes", "from": "question", "question": "repair-time", "value": 3, "effort": 1, "list": "B", "ask": "How long do common repairs take? Only show times you can keep.", "themes": ["speed", "turnaround", "same day", "waiting"] },
+    { "id": "warranty", "label": "Warranty on repairs", "from": "question", "question": "warranty", "value": 3, "effort": 1, "list": "B", "ask": "Do you give a warranty on repairs? How long, and what does it cover?", "themes": ["warranty", "came back broken"] },
+    { "id": "freeCheck", "label": "Free check or quote", "from": "question", "question": "free-check", "value": 2, "effort": 1, "list": "B", "ask": "Is the check or quote free? Always, or only if the repair goes ahead?", "themes": ["quote", "honest"] },
+    { "id": "partsQuality", "label": "Says what parts are used", "from": "question", "question": "parts-quality", "value": 2, "effort": 1, "list": "B", "ask": "Which parts do you use: original, or compatible? Does the customer get a choice?", "themes": ["parts", "quality"] },
+    { "id": "dataSafety", "label": "Says how the customer's data is kept safe", "from": "question", "question": "data-safety", "value": 2, "effort": 1, "list": "B", "ask": "Do you need the passcode? What happens to photos and data during a repair?", "themes": ["data", "privacy", "trust"] },
+    { "id": "mailIn", "label": "Repairs by post or collection", "from": "question", "question": "mail-in", "value": 1, "effort": 2, "list": "B", "ask": "Do you offer repairs by post or collection? (Only if you really do.)" },
+    { "id": "sellsDevices", "label": "Sells refurbished phones", "from": "question", "question": "sells-devices", "value": 1, "effort": 1, "list": "B", "ask": "Do you sell refurbished phones? Which ones, and with what warranty?" },
+    { "id": "buysDevices", "label": "Buys or trades in old phones", "from": "question", "question": "buys-devices", "value": 1, "effort": 1, "list": "B", "ask": "Do you buy or trade in old phones?" }
+  ],
+  "ownerJobs": [
+    "On the Google Business Profile, choose the most specific category the shop really is (for example a phone repair category) and list the main repairs as services."
+  ]
+}

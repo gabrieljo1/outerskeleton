@@ -1,0 +1,88 @@
+{
+  "sample": true,
+  "name": "Sample Shop",
+  "tagline": "Invented details. Not a real business.",
+  "description": "Sample Shop is invented data for previewing this skeleton. Replace every value before a live build.",
+  "url": "https://sample-shop.example/",
+  "phone": "0161 496 0000",
+  "whatsapp": "07700 900000",
+  "email": "hello@sample-shop.example",
+  "address": {
+    "line1": "1 Sample Street",
+    "town": "Sampletown",
+    "postcode": "ZZ99 9ZZ"
+  },
+  "legal": {
+    "name": "Sample Shop"
+  },
+  "hours": {
+    "mon": [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    "tue": [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    "wed": [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    "thu": [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    "fri": [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    "sat": [
+      [
+        "10:00",
+        "16:00"
+      ]
+    ],
+    "sun": []
+  },
+  "hoursExceptions": [],
+  "reviewUrl": "https://g.page/r/sample-review-link/review",
+  "categories": [
+    {
+      "id": "first",
+      "label": "First group"
+    },
+    {
+      "id": "second",
+      "label": "Second group"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-one",
+      "name": "Sample item one",
+      "category": "first",
+      "price": 5,
+      "summary": "Invented.",
+      "sample": true
+    },
+    {
+      "id": "item-two",
+      "name": "Sample item two",
+      "category": "second",
+      "price": 12.5,
+      "priceFrom": true,
+      "summary": "Invented.",
+      "sample": true
+    }
+  ]
+}

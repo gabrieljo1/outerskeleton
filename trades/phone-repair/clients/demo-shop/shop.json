@@ -1,0 +1,74 @@
+{
+  "sample": true,
+  "name": "The Mended Otter",
+  "tagline": "Phone, tablet and laptop repairs",
+  "description": "The Mended Otter is an invented repair shop that shows what OuterSkeleton builds. The shop, its prices and its contact details are not real.",
+  "url": "https://gabrieljo1.github.io/outerskeleton/",
+  "phone": "0161 496 0142",
+  "whatsapp": "07700 900142",
+  "email": "hello@mended-otter.example",
+  "address": {
+    "line1": "3 Invented Row",
+    "town": "Sampletown",
+    "postcode": "ZZ99 9ZZ",
+    "directionsNote": "On the corner, under the yellow sign.",
+    "photo": "front"
+  },
+  "legal": {
+    "name": "The Mended Otter"
+  },
+  "hours": {
+    "mon": [["09:30", "18:00"]],
+    "tue": [["09:30", "18:00"]],
+    "wed": [["09:30", "13:00"]],
+    "thu": [["09:30", "19:30"]],
+    "fri": [["09:30", "18:00"]],
+    "sat": [["10:00", "17:00"]],
+    "sun": []
+  },
+  "hoursExceptions": [
+    { "date": "2027-03-26", "closed": true, "note": "Good Friday" },
+    { "date": "2027-03-29", "closed": true, "note": "Easter Monday" }
+  ],
+  "reviewUrl": "https://g.page/r/sample-review-link/review",
+  "photos": [
+    { "id": "front", "file": "front.webp", "alt": "Drawing of a brick shop front with a yellow sign reading The Mended Otter and phones in the window." },
+    { "id": "inside", "file": "inside.webp", "alt": "Drawing of a repair bench with tools on a pegboard, shelves of phone cases and a cracked phone under a lamp." }
+  ],
+  "categories": [
+    { "id": "phone", "label": "Phone" },
+    { "id": "tablet", "label": "Tablet" },
+    { "id": "laptop", "label": "Laptop" }
+  ],
+  "items": [
+    { "id": "phone-screen", "name": "Phone screen repair", "category": "phone", "price": 55, "priceFrom": true, "summary": "Cracked glass, lines, or a screen that ignores your finger.", "description": "We fit a new screen, then test touch, brightness and the front camera before you pay.", "details": [["Usually takes", "About an hour"], ["Bring", "The phone, and its passcode if you want us to test it"]], "photo": "phone-screen.webp", "alt": "Drawing of a phone with a cracked screen next to a screwdriver." },
+    { "id": "phone-battery", "name": "Phone battery replacement", "category": "phone", "price": 40, "summary": "For phones that run flat by lunchtime or shut down in the cold.", "details": [["Usually takes", "40 minutes"]], "photo": "phone-battery.webp", "alt": "Drawing of an open phone showing its battery, with a new battery beside it." },
+    { "id": "phone-charging", "name": "Charging port clean or repair", "category": "phone", "price": 20, "priceFrom": true, "summary": "Loose cable, slow charging or no charging at all.", "description": "Often it is only pocket fluff. We clean the port first and only replace it if that does not work.", "photo": "phone-charging.webp", "alt": "Drawing of the bottom of a phone with a charging cable about to go in." },
+    { "id": "phone-camera", "name": "Phone camera repair", "category": "phone", "price": 45, "priceFrom": true, "summary": "Blurred photos, a cracked lens or a camera that will not open." },
+    { "id": "phone-water", "name": "Water damage check", "category": "phone", "summary": "Turn it off, do not charge it, and bring it in as soon as you can." },
+    { "id": "tablet-screen", "name": "Tablet screen repair", "category": "tablet", "price": 70, "priceFrom": true, "summary": "Cracked glass on most tablets.", "details": [["Usually takes", "One working day"]], "photo": "tablet-screen.webp", "alt": "Drawing of a tablet with a cracked screen next to a screwdriver." },
+    { "id": "tablet-battery", "name": "Tablet battery replacement", "category": "tablet", "summary": "The price depends on the model." },
+    { "id": "laptop-keyboard", "name": "Laptop keyboard repair", "category": "laptop", "price": 65, "priceFrom": true, "summary": "Missing keys, stuck keys, or tea in the keyboard.", "photo": "laptop-keyboard.webp", "alt": "Drawing of a laptop with one yellow replacement key." },
+    { "id": "laptop-storage", "name": "Laptop storage upgrade", "category": "laptop", "price": 50, "priceFrom": true, "summary": "A bigger, faster drive with your files copied across. The drive is extra." },
+    { "id": "laptop-slow", "name": "Slow laptop check", "category": "laptop", "price": 25, "summary": "We find out why it is slow and tell you what is worth fixing." }
+  ],
+  "extra": {
+    "priceNote": "Prices include VAT and parts unless the repair says otherwise. All prices here are invented.",
+    "warranty": "90 days on the part we fitted.",
+    "repairSteps": [
+      "Tell us the device and what is wrong, on WhatsApp or at the counter.",
+      "We check it and tell you the price before we start.",
+      "We mend it, test it with you, and you pay when you collect it."
+    ],
+    "visitPhoto": "inside",
+    "refurbished": {
+      "enabled": true,
+      "intro": "Phones we have mended, tested and wiped.",
+      "phones": [
+        { "name": "Otterphone 8, black", "storage": "128 GB", "condition": "Light scratches on the back, new battery", "price": 145, "warranty": "6 months' warranty." },
+        { "name": "Otterphone 6 Mini, blue", "storage": "64 GB", "condition": "Small dent in one corner, screen like new", "price": 85, "warranty": "6 months' warranty." }
+      ]
+    },
+    "weBuy": { "enabled": false }
+  }
+}

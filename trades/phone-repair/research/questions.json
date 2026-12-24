@@ -1,0 +1,68 @@
+{
+  "about": "Phone repair questions, asked as well as OuterSkeleton's general ones (research/questions.json there). One judgment each. Read by a person before the first run.",
+  "questions": [
+    {
+      "id": "repair-price-depth",
+      "type": "score",
+      "pages": ["home", "prices"],
+      "instructions": "How complete is the repair price list on this page?",
+      "criteria": [
+        "No repair prices",
+        "A few prices, or only 'from' prices",
+        "Prices for common repairs on popular models",
+        "Prices for most repairs, listed by model"
+      ]
+    },
+    {
+      "id": "devices-listed",
+      "type": "score",
+      "instructions": "How clearly does the page show which devices and models the shop repairs?",
+      "criteria": [
+        "No devices named",
+        "Only brands named",
+        "Main brands and some models named",
+        "A list by brand and model"
+      ]
+    },
+    {
+      "id": "repair-time",
+      "type": "noul",
+      "instructions": "Does the page say how long a repair usually takes, for example 'same day' or '30 minutes for a screen'?"
+    },
+    {
+      "id": "warranty",
+      "type": "noul",
+      "instructions": "Does the page mention a warranty or guarantee on repairs?"
+    },
+    {
+      "id": "free-check",
+      "type": "noul",
+      "instructions": "Does the page offer a free check, diagnosis or quote?"
+    },
+    {
+      "id": "parts-quality",
+      "type": "noul",
+      "instructions": "Does the page say what kind of parts are used, such as original, genuine or compatible parts?"
+    },
+    {
+      "id": "data-safety",
+      "type": "noul",
+      "instructions": "Does the page say anything about keeping the customer's data safe during a repair, or whether they need to give their passcode?"
+    },
+    {
+      "id": "mail-in",
+      "type": "noul",
+      "instructions": "Does the page offer repairs by post, or collection and delivery?"
+    },
+    {
+      "id": "sells-devices",
+      "type": "noul",
+      "instructions": "Does the page offer used or refurbished phones or tablets for sale?"
+    },
+    {
+      "id": "buys-devices",
+      "type": "noul",
+      "instructions": "Does the page offer to buy or trade in customers' old phones or tablets?"
+    }
+  ]
+}

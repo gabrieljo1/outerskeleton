@@ -1,0 +1,78 @@
+{
+  "about": "General questions, asked of every shop's pages in every trade. One judgment each. Trade questions live in trades/<trade>/research/questions.json. noul = probability of yes (0..1); choice = one of the criteria keys; score = a level (0 = the first criterion). 'pages' limits a question to page kinds (home, prices, contact, about, warranty); left out, it is asked on every page.",
+  "questions": [
+    {
+      "id": "clear-first-screen",
+      "type": "score",
+      "pages": ["home"],
+      "instructions": "Read the start of this page's text. How clearly does it say what the business does and where it is?",
+      "criteria": [
+        "It does not say what the business does",
+        "It says what the business does, but not where",
+        "It says what the business does and roughly where",
+        "The first lines say what the business does, where it is, and how to get in touch"
+      ]
+    },
+    {
+      "id": "main-action",
+      "type": "choice",
+      "pages": ["home"],
+      "instructions": "What is the main thing this page asks a customer to do?",
+      "criteria": {
+        "call": "Phone the shop",
+        "message": "Send a message (WhatsApp, text, email or a contact form)",
+        "visit": "Come to the shop",
+        "book-online": "Book a time online",
+        "buy-online": "Buy or pay online",
+        "unclear": "No clear main action"
+      }
+    },
+    {
+      "id": "next-step",
+      "type": "noul",
+      "instructions": "Does the page tell the customer what to do next, such as call, send a message or come in?"
+    },
+    {
+      "id": "after-contact",
+      "type": "noul",
+      "instructions": "Does the page explain what happens after a customer gets in touch or comes in, for example a check, then a price, then the work?"
+    },
+    {
+      "id": "price-specific",
+      "type": "noul",
+      "instructions": "Does the page give a price for a specific, named job or product? 'From' prices alone, or 'contact us for a price', count as no."
+    },
+    {
+      "id": "finding-the-shop",
+      "type": "noul",
+      "pages": ["home", "contact", "about"],
+      "instructions": "Does the page help a customer find the shop in person, for example with landmarks, parking, public transport, or which door to use? An address alone counts as no."
+    },
+    {
+      "id": "payment-methods",
+      "type": "noul",
+      "instructions": "Does the page say which ways of paying the shop accepts, such as cash, card or contactless?"
+    },
+    {
+      "id": "hours-exceptions",
+      "type": "noul",
+      "pages": ["home", "contact"],
+      "instructions": "Does the page mention holiday or other special opening hours?"
+    },
+    {
+      "id": "reviews-shown",
+      "type": "noul",
+      "instructions": "Does the page show customer reviews, star ratings or testimonials?"
+    },
+    {
+      "id": "online-booking-payment",
+      "type": "noul",
+      "instructions": "Can a customer book a time slot, create an account or pay online through this page?"
+    },
+    {
+      "id": "superlative-claims",
+      "type": "noul",
+      "instructions": "Does the page claim the business is the best, cheapest, fastest or number one?"
+    }
+  ]
+}

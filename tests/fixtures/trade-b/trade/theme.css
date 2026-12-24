@@ -1,0 +1,2 @@
+/* Trade B extras (test fixture). */
+.block-notice .notice-box { border: var(--rule-w) solid var(--accent); padding: 16px; border-radius: var(--radius); }

@@ -1,0 +1,29 @@
+node_modules/
+
+# Build and test output
+dist/
+site/
+**/tests/out/
+**/tests/shots/
+last-run.txt
+
+# Research: rival screenshots and page text never leave this computer
+raw/
+trades/*/research/*/
+
+# Real shops stay out of the public repo. Only the invented ones are tracked.
+trades/*/clients/*
+!trades/*/clients/sample-shop/
+!trades/*/clients/demo-shop/
+
+# Secrets, keys and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.cache*
+*.sqlite*
+*.db
+.claude/settings.local.json
+CLAUDE.local.md

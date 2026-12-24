@@ -1,0 +1,57 @@
+{
+  "trade": "CHANGE ME: the name of the trade",
+  "schemaType": "LocalBusiness",
+  "mapLinks": [
+    "google",
+    "apple"
+  ],
+  "blocks": {
+    "header": true,
+    "list": true,
+    "detail": true,
+    "enquiry": true,
+    "hours": true,
+    "directions": true,
+    "call": true
+  },
+  "order": [
+    "list",
+    "enquiry",
+    "hours",
+    "directions"
+  ],
+  "allowedLinkHosts": [],
+  "extraBlocks": [],
+  "words": {
+    "listHeading": "Prices",
+    "tabList": "Prices",
+    "enquiryHeading": "Ask us"
+  },
+  "enquiry": {
+    "steps": [
+      {
+        "id": "topic",
+        "type": "choice",
+        "legend": "What is it about?",
+        "options": "categories",
+        "required": true,
+        "line": "About: {value}"
+      },
+      {
+        "id": "detail",
+        "type": "textarea",
+        "legend": "Anything else?",
+        "required": false,
+        "line": "{value}"
+      },
+      {
+        "id": "name",
+        "type": "text",
+        "legend": "Your first name",
+        "required": false,
+        "autocomplete": "given-name",
+        "line": "My name is {value}."
+      }
+    ]
+  }
+}

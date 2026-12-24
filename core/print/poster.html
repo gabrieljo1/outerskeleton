@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="robots" content="noindex, nofollow">
+<title>A4 poster | {{NAME}}</title>
+<style>
+{{CSS}}
+@page { size: A4; margin: 0; }
+</style>
+</head>
+<body class="print print-a4">
+{{PREVIEW_STRIP}}<div class="sheet-a4">
+  <h1 class="p-name{{NAME_SIZE}}">{{NAME}}</h1>
+  {{TAGLINE}}
+  <div class="p-qr">{{QR}}<p class="p-cta">{{CTA}}</p><p class="p-url">{{URL_TEXT}}</p></div>
+  <div class="p-facts">
+    {{HOURS}}
+    {{CONTACT}}
+  </div>
+</div>
+</body>
+</html>

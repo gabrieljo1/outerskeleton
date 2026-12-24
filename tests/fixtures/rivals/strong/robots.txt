@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /private/
+
+User-agent: OuterSkeletonResearch
+Disallow: /private/
+Disallow: /about.html
